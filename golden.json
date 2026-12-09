@@ -1,0 +1,322 @@
+[
+ {
+  "id": "q01",
+  "question": "How many days do I have to return a product?",
+  "reference_answer": "You can return most products within 10 days of delivery.",
+  "relevance": {
+   "D01": 2
+  },
+  "relevant_doc_ids": [
+   "D01"
+  ],
+  "must_contain": [
+   "10 days"
+  ]
+ },
+ {
+  "id": "q02",
+  "question": "How long does a refund take?",
+  "reference_answer": "Refunds are processed within 5 to 7 business days after we receive and inspect the returned item.",
+  "relevance": {
+   "D02": 2,
+   "D01": 1
+  },
+  "relevant_doc_ids": [
+   "D01",
+   "D02"
+  ],
+  "must_contain": [
+   "5 to 7"
+  ]
+ },
+ {
+  "id": "q03",
+  "question": "How long is the warranty on the Nimbus Laptop 14?",
+  "reference_answer": "The Nimbus Laptop 14 has a 2 year warranty.",
+  "relevance": {
+   "D13": 2,
+   "D03": 2
+  },
+  "relevant_doc_ids": [
+   "D03",
+   "D13"
+  ],
+  "must_contain": [
+   "2 year"
+  ]
+ },
+ {
+  "id": "q04",
+  "question": "Is shipping free?",
+  "reference_answer": "Shipping is free for orders above Rs 999. For smaller orders a flat fee of Rs 49 applies.",
+  "relevance": {
+   "D04": 2
+  },
+  "relevant_doc_ids": [
+   "D04"
+  ],
+  "must_contain": [
+   "999"
+  ]
+ },
+ {
+  "id": "q05",
+  "question": "Can I get my order delivered the next day?",
+  "reference_answer": "Express delivery takes 1 to 2 business days in 25 metro cities and costs Rs 149.",
+  "relevance": {
+   "D05": 2,
+   "D04": 1
+  },
+  "relevant_doc_ids": [
+   "D04",
+   "D05"
+  ],
+  "must_contain": [
+   "1 to 2"
+  ]
+ },
+ {
+  "id": "q06",
+  "question": "Do you ship outside India?",
+  "reference_answer": "No. VoltKart currently ships only within India. International shipping is planned for 2027.",
+  "relevance": {
+   "D06": 2
+  },
+  "relevant_doc_ids": [
+   "D06"
+  ],
+  "must_contain": [
+   "only within India"
+  ]
+ },
+ {
+  "id": "q07",
+  "question": "Is cash on delivery available and is there a fee?",
+  "reference_answer": "Yes, cash on delivery is available for orders up to Rs 20,000 with a Rs 30 handling fee.",
+  "relevance": {
+   "D07": 2
+  },
+  "relevant_doc_ids": [
+   "D07"
+  ],
+  "must_contain": [
+   "Rs 30"
+  ]
+ },
+ {
+  "id": "q08",
+  "question": "Do you offer no-cost EMI?",
+  "reference_answer": "Yes. No-cost EMI is available on orders above Rs 5,000 with select credit cards for 3, 6 or 9 months.",
+  "relevance": {
+   "D08": 2
+  },
+  "relevant_doc_ids": [
+   "D08"
+  ],
+  "must_contain": [
+   "5,000"
+  ]
+ },
+ {
+  "id": "q09",
+  "question": "Can I cancel my order after it has shipped?",
+  "reference_answer": "You can cancel free of charge only until the order is shipped. After shipping you must wait for delivery and then request a return.",
+  "relevance": {
+   "D09": 2,
+   "D01": 1
+  },
+  "relevant_doc_ids": [
+   "D01",
+   "D09"
+  ],
+  "must_contain": [
+   "until it is shipped"
+  ]
+ },
+ {
+  "id": "q10",
+  "question": "How do I track my order?",
+  "reference_answer": "After your order ships you get an SMS and an email with a tracking link. You can also track it under My Orders in the app.",
+  "relevance": {
+   "D10": 2
+  },
+  "relevant_doc_ids": [
+   "D10"
+  ],
+  "must_contain": [
+   "tracking link"
+  ]
+ },
+ {
+  "id": "q11",
+  "question": "What is the battery life of the Pulse Buds?",
+  "reference_answer": "Pulse Buds give up to 30 hours of battery life with the charging case.",
+  "relevance": {
+   "D12": 2
+  },
+  "relevant_doc_ids": [
+   "D12"
+  ],
+  "must_contain": [
+   "30 hours"
+  ]
+ },
+ {
+  "id": "q12",
+  "question": "How big is the Lumen monitor and what does it cost?",
+  "reference_answer": "Lumen is a 27 inch 4K monitor and costs Rs 28,999.",
+  "relevance": {
+   "D14": 2
+  },
+  "relevant_doc_ids": [
+   "D14"
+  ],
+  "must_contain": [
+   "27 inch",
+   "28,999"
+  ]
+ },
+ {
+  "id": "q13",
+  "question": "Can the Charge Brick power my laptop and phone together?",
+  "reference_answer": "Yes. Charge Brick is a 65W charger that can charge a laptop, a phone and earbuds at the same time.",
+  "relevance": {
+   "D15": 2
+  },
+  "relevant_doc_ids": [
+   "D15"
+  ],
+  "must_contain": [
+   "same time"
+  ]
+ },
+ {
+  "id": "q14",
+  "question": "How many VoltPoints do I earn on a purchase?",
+  "reference_answer": "You earn 1 VoltPoint for every Rs 100 spent.",
+  "relevance": {
+   "D16": 2
+  },
+  "relevant_doc_ids": [
+   "D16"
+  ],
+  "must_contain": [
+   "1 VoltPoint"
+  ]
+ },
+ {
+  "id": "q15",
+  "question": "Do students get a discount?",
+  "reference_answer": "Yes. Students get 5 percent off laptops and monitors after verifying a valid student ID.",
+  "relevance": {
+   "D17": 2
+  },
+  "relevant_doc_ids": [
+   "D17"
+  ],
+  "must_contain": [
+   "5 percent"
+  ]
+ },
+ {
+  "id": "q16",
+  "question": "What are the customer support hours?",
+  "reference_answer": "Customer support is available from 9 am to 9 pm IST, Monday to Saturday.",
+  "relevance": {
+   "D18": 2
+  },
+  "relevant_doc_ids": [
+   "D18"
+  ],
+  "must_contain": [
+   "9 am to 9 pm"
+  ]
+ },
+ {
+  "id": "q17",
+  "question": "How do I delete my account?",
+  "reference_answer": "Go to Settings, then Privacy. Your data is deleted within 30 days, except invoices, which we keep for 8 years.",
+  "relevance": {
+   "D19": 2
+  },
+  "relevant_doc_ids": [
+   "D19"
+  ],
+  "must_contain": [
+   "30 days"
+  ]
+ },
+ {
+  "id": "q18",
+  "question": "Can I send back a gadget I do not like?",
+  "reference_answer": "Yes. You can return most products within 10 days of delivery if they are unused and in original packaging.",
+  "relevance": {
+   "D01": 2
+  },
+  "relevant_doc_ids": [
+   "D01"
+  ],
+  "must_contain": [
+   "10 days"
+  ]
+ },
+ {
+  "id": "q19",
+  "question": "My earphones got wet. Will the warranty fix them?",
+  "reference_answer": "No. The warranty covers manufacturing defects only, not water damage.",
+  "relevance": {
+   "D03": 2,
+   "D12": 1
+  },
+  "relevant_doc_ids": [
+   "D03",
+   "D12"
+  ],
+  "must_contain": [
+   "not cover",
+   "water"
+  ]
+ },
+ {
+  "id": "q20",
+  "question": "When will my money be returned?",
+  "reference_answer": "Refunds are processed within 5 to 7 business days after we receive and inspect the returned item.",
+  "relevance": {
+   "D02": 2
+  },
+  "relevant_doc_ids": [
+   "D02"
+  ],
+  "must_contain": [
+   "5 to 7"
+  ]
+ },
+ {
+  "id": "q21",
+  "question": "Do you deliver internationally?",
+  "reference_answer": "No. VoltKart currently ships only within India. International shipping is planned for 2027.",
+  "relevance": {
+   "D06": 2
+  },
+  "relevant_doc_ids": [
+   "D06"
+  ],
+  "must_contain": [
+   "only within India"
+  ]
+ },
+ {
+  "id": "q22",
+  "question": "Any cheaper laptop deals for college kids?",
+  "reference_answer": "Yes. Students get 5 percent off laptops and monitors after verifying a valid student ID.",
+  "relevance": {
+   "D17": 2
+  },
+  "relevant_doc_ids": [
+   "D17"
+  ],
+  "must_contain": [
+   "water damage"
+  ]
+ }
+]
