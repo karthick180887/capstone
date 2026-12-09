@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "question": "How many customers do we have?",
+  "gold_sql": "SELECT COUNT(*) FROM customers"
+ },
+ {
+  "id": "s02",
+  "question": "List the names of products in the Audio category.",
+  "gold_sql": "SELECT name FROM products WHERE category = 'Audio'"
+ },
+ {
+  "id": "s03",
+  "question": "What is the total revenue from delivered orders?",
+  "gold_sql": "SELECT SUM(total_amount) FROM orders WHERE status = 'delivered'"
+ },
+ {
+  "id": "s04",
+  "question": "How many orders were placed in March 2026?",
+  "gold_sql": "SELECT COUNT(*) FROM orders WHERE order_date >= '2026-03-01' AND order_date < '2026-04-01'"
+ },
+ {
+  "id": "s05",
+  "question": "Who are the top 3 customers by total spend? Show their names.",
+  "gold_sql": "SELECT c.name FROM customers c JOIN orders o ON o.customer_id = c.customer_id GROUP BY c.customer_id ORDER BY SUM(o.total_amount) DESC LIMIT 3"
+ },
+ {
+  "id": "s06",
+  "question": "Which products have never been ordered?",
+  "gold_sql": "SELECT p.name FROM products p LEFT JOIN order_items oi ON oi.product_id = p.product_id WHERE oi.item_id IS NULL"
+ },
+ {
+  "id": "s07",
+  "question": "What is the average order value for customers in Mumbai?",
+  "gold_sql": "SELECT AVG(o.total_amount) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE c.city = 'Mumbai'"
+ },
+ {
+  "id": "s08",
+  "question": "How many units of Pulse Buds were sold?",
+  "gold_sql": "SELECT SUM(oi.quantity) FROM order_items oi JOIN products p ON p.product_id = oi.product_id WHERE p.name = 'Pulse Buds'"
+ },
+ {
+  "id": "s09",
+  "question": "How many orders are there in each status?",
+  "gold_sql": "SELECT status, COUNT(*) FROM orders GROUP BY status"
+ },
+ {
+  "id": "s10",
+  "question": "What is the total quantity ordered in each product category?",
+  "gold_sql": "SELECT p.category, SUM(oi.quantity) FROM order_items oi JOIN products p ON p.product_id = oi.product_id GROUP BY p.category"
+ },
+ {
+  "id": "s11",
+  "question": "Which customers have placed more than 3 orders?",
+  "gold_sql": "SELECT c.name FROM customers c JOIN orders o ON o.customer_id = c.customer_id GROUP BY c.customer_id HAVING COUNT(*) > 3"
+ }
+]
